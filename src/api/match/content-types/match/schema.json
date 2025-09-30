@@ -1,0 +1,54 @@
+{
+  "kind": "collectionType",
+  "collectionName": "matches",
+  "info": {
+    "singularName": "match",
+    "pluralName": "matches",
+    "displayName": "Match"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "matchType": {
+      "type": "enumeration",
+      "required": true,
+      "default": "FUTEBOL",
+      "enum": [
+        "FUTEBOL",
+        "FUTSAL"
+      ]
+    },
+    "matchStatus": {
+      "type": "enumeration",
+      "required": true,
+      "default": "WAITING",
+      "enum": [
+        "WAITING",
+        "IN_PROGRESS",
+        "PAUSED",
+        "FINALIZED"
+      ]
+    },
+    "startInstant": {
+      "type": "biginteger",
+      "required": false
+    },
+    "leftTeam": {
+      "type": "component",
+      "component": "shared.team",
+      "repeatable": false
+    },
+    "rightTeam": {
+      "type": "component",
+      "component": "shared.team",
+      "repeatable": false
+    },
+    "note": {
+      "type": "component",
+      "component": "shared.rich-text",
+      "repeatable": true
+    }
+  }
+}

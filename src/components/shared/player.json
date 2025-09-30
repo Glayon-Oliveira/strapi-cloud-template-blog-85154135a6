@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_shared_players",
+  "info": {
+    "displayName": "Player",
+    "icon": "allergies"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "otherName": {
+      "type": "string"
+    },
+    "golsTotal": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0
+    },
+    "yellowCardTotal": {
+      "type": "integer",
+      "required": true,
+      "default": 0,
+      "min": 0,
+      "max": 2
+    },
+    "isReddish": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    }
+  },
+  "config": {}
+}

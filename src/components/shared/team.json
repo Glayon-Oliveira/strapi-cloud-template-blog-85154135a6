@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_teams",
+  "info": {
+    "displayName": "Team"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "color": {
+      "type": "string",
+      "required": true
+    },
+    "mainPlayers": {
+      "type": "component",
+      "component": "shared.player",
+      "repeatable": true
+    },
+    "reservePlayers": {
+      "type": "component",
+      "component": "shared.player",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
